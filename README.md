@@ -1,4 +1,4 @@
-> i am a full time student taking important exams ! please be patient
+> please be patient . slowing coming back
 <div align=center />
 
   ![view counter](https://komarev.com/ghpvc/?username=strawbrrycream&color=A84444&style=flat&label=🎁)
